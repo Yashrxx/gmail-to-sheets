@@ -1,0 +1,37 @@
+# Credentials - NEVER COMMIT
+credentials/
+token.pickle
+token.json
+state.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+.installed.cfg
+.eggs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
