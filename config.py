@@ -14,7 +14,7 @@ SCOPES = [
 # Google Sheets Configuration
 # Replace with your actual spreadsheet ID from the URL:
 # https://docs.google.com/spreadsheets/d/{SPREADSHEET_ID}/edit
-SPREADSHEET_ID = 'YOUR_SPREADSHEET_ID_HERE'
+SPREADSHEET_ID = '1a1MIFQTRitJZ7DgfIEEdv1EWuu_g9HKYmYT9N_UVf80'
 
 # Sheet name where emails will be logged
 SHEET_NAME = 'Emails'
